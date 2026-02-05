@@ -1,57 +1,3 @@
-/* New styles for ala carte options */
-.ht-booking-selected-option {
-  padding: 0.75rem;
-  margin: 0.75rem 0;
-  background: #e8f4f8;
-  border-radius: 5px;
-  border-left: 4px solid #2196F3;
-}
-
-.ht-booking-selected-option-label {
-  font-size: 0.9rem;
-  color: #333;
-}
-
-.ht-booking-ala-carte-options {
-  padding: 1rem;
-  margin: 1rem 0;
-  background: #f8f9fa;
-  border-radius: 8px;
-  border: 1px solid #dee2e6;
-}
-
-.ht-booking-cancel-option-btn {
-  margin-top: 1rem;
-  padding: 0.5rem 1rem;
-  background: #6c757d;
-  color: white;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-  font-size: 0.9rem;
-}
-
-.ht-booking-cancel-option-btn:hover {
-  background: #5a6268;
-}
-
-.ht-booking-ala-carte-btn-selected {
-  background: #28a745;
-  color: white;
-  border-color: #28a745;
-}
-
-.ht-booking-ala-carte-btn-selected:hover {
-  background: #218838;
-  border-color: #1e7e34;
-}
-
-/* Optional haircut style note */
-.text-muted.mt-2 small {
-  font-style: italic;
-}
-
-/* Choose Service Styles - Matching BookAppointment Design */
 .ht-choose-service {
   min-height: 100vh;
   background-color: #fff2fa;
@@ -86,7 +32,7 @@
   line-height: 1.6;
 }
 
-/* Progress Steps - WITH ICONS (SAME AS BOOKAPPOINTMENT) */
+/* Progress Steps - NO ICONS */
 .ht-service-progress-row {
   margin: 60px 0;
 }
@@ -145,58 +91,9 @@
   position: relative;
 }
 
-/* Add icons to step circles using pseudo-elements */
-.ht-service-step-circle::before {
-  font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
-  font-size: 20px;
-}
-
-/* Information Step Icon */
-.ht-service-step:nth-child(1) .ht-service-step-circle::before {
-  content: '📋';
-}
-
-/* Choose Service Step Icon */
-.ht-service-step:nth-child(2) .ht-service-step-circle::before {
-  content: '✂️';
-}
-
-/* Schedule Step Icon */
-.ht-service-step:nth-child(3) .ht-service-step-circle::before {
-  content: '📅';
-}
-
-/* Confirmation Step Icon */
-.ht-service-step:nth-child(4) .ht-service-step-circle::before {
-  content: '✅';
-}
-
-/* Hide number when not active */
+/* Show number always */
 .ht-service-step-circle span {
-  display: none;
-}
-
-/* Show number when step is active */
-.ht-service-step-active .ht-service-step-circle span {
   display: block;
-  position: absolute;
-  bottom: -5px;
-  right: -5px;
-  background: #f53799;
-  color: white;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  font-size: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 2px solid white;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-}
-
-.ht-service-step-active .ht-service-step-circle::before {
-  content: ''; /* Hide emoji when active */
 }
 
 .ht-service-step-active .ht-service-step-circle {
@@ -327,7 +224,6 @@
   margin-bottom: 10px;
 }
 
-/* DEFAULT STATE - Not checked/selected */
 .ht-service-option-card {
   background-color: white;
   border-radius: 20px;
@@ -366,7 +262,6 @@
   flex: 1;
 }
 
-/* Checkmark is hidden by default */
 .ht-service-option-checkmark {
   width: 30px;
   height: 30px;
@@ -384,7 +279,6 @@
   transition: all 0.3s ease;
 }
 
-/* Show checkmark when selected */
 .ht-service-option-selected .ht-service-option-checkmark {
   opacity: 1;
   transform: scale(1);
@@ -445,7 +339,6 @@
   transform: translateY(-2px);
 }
 
-/* Checkbox default state - unchecked */
 .ht-service-checkbox {
   width: 24px;
   height: 24px;
@@ -462,7 +355,6 @@
   background-color: white;
 }
 
-/* Checkbox when checked */
 .ht-service-checkbox-checked {
   background-color: #f53799;
   border-color: #f53799;

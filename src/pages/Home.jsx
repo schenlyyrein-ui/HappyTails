@@ -1,9 +1,15 @@
 import React from 'react';
 import { Container, Row, Col, Button } from 'react-bootstrap';
+import HappyTails2 from '../components/HappyTails2';
 
 const Home = () => {
   return (
     <div className="home-page">
+      {/* Add the special navbar with login dropdown for Home page only */}
+      <div className="homepage-navbar-wrapper">
+        <HappyTails2 />
+      </div>
+      
       <div className="page-header">
         <Container>
           <h1>Welcome to HappyTails</h1>

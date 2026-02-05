@@ -92,51 +92,9 @@
   position: relative;
 }
 
-.ht-schedule-step-circle::before {
-  font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
-  font-size: 20px;
-}
-
-.ht-schedule-step:nth-child(1) .ht-schedule-step-circle::before {
-  content: '📋';
-}
-
-.ht-schedule-step:nth-child(2) .ht-schedule-step-circle::before {
-  content: '✂️';
-}
-
-.ht-schedule-step:nth-child(3) .ht-schedule-step-circle::before {
-  content: '📅';
-}
-
-.ht-schedule-step:nth-child(4) .ht-schedule-step-circle::before {
-  content: '✅';
-}
-
+/* Show number always */
 .ht-schedule-step-circle span {
-  display: none;
-}
-
-.ht-schedule-step-active .ht-schedule-step-circle span {
   display: block;
-  position: absolute;
-  bottom: -5px;
-  right: -5px;
-  background: #f53799;
-  color: white;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  font-size: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 2px solid white;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-}
-
-.ht-schedule-step-active .ht-schedule-step-circle::before {
-  content: '';
 }
 
 .ht-schedule-step-active .ht-schedule-step-circle {
@@ -791,6 +749,53 @@
   opacity: 0.7;
 }
 
+/* Make steps clickable */
+.ht-schedule-step-clickable {
+  cursor: pointer;
+}
+
+.ht-schedule-step-clickable:hover .ht-schedule-step-circle {
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.ht-schedule-step-clickable:hover .ht-schedule-step-label {
+  color: #f53799;
+  font-weight: 600;
+}
+
+/* Disable clicking on future steps (except confirmation which has special logic) */
+.ht-schedule-step:not(.ht-schedule-step-clickable) {
+  cursor: default;
+  opacity: 0.7;
+}
+
+/* Confirmation step styling when not ready */
+.ht-schedule-step:nth-child(4):not(.ht-schedule-step-active):not(.ht-schedule-step-clickable) {
+  position: relative;
+}
+
+.ht-schedule-step:nth-child(4):not(.ht-schedule-step-active):not(.ht-schedule-step-clickable)::after {
+  content: 'Select time first';
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #f53799;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.ht-schedule-step:nth-child(4):not(.ht-schedule-step-active):not(.ht-schedule-step-clickable):hover::after {
+  opacity: 1;
+}
+
 /* Responsive Design */
 @media (max-width: 992px) {
   .ht-schedule-main-title {
@@ -953,49 +958,42 @@
   }
 }
 
-/* Make steps clickable */
-.ht-schedule-step-clickable {
-  cursor: pointer;
-}
-
-.ht-schedule-step-clickable:hover .ht-schedule-step-circle {
-  transform: scale(1.1);
-  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
-}
-
-.ht-schedule-step-clickable:hover .ht-schedule-step-label {
-  color: #f53799;
-  font-weight: 600;
-}
-
-/* Disable clicking on future steps (except confirmation which has special logic) */
-.ht-schedule-step:not(.ht-schedule-step-clickable) {
-  cursor: default;
-  opacity: 0.7;
-}
-
-/* Confirmation step styling when not ready */
-.ht-schedule-step:nth-child(4):not(.ht-schedule-step-active):not(.ht-schedule-step-clickable) {
-  position: relative;
-}
-
-.ht-schedule-step:nth-child(4):not(.ht-schedule-step-active):not(.ht-schedule-step-clickable)::after {
-  content: 'Select time first';
-  position: absolute;
-  top: -30px;
-  left: 50%;
-  transform: translateX(-50%);
-  background-color: #f53799;
-  color: white;
-  padding: 4px 8px;
-  border-radius: 4px;
-  font-size: 0.7rem;
-  white-space: nowrap;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-  pointer-events: none;
-}
-
-.ht-schedule-step:nth-child(4):not(.ht-schedule-step-active):not(.ht-schedule-step-clickable):hover::after {
-  opacity: 1;
+@media (max-width: 400px) {
+  .ht-schedule-main-title {
+    font-size: 1.6rem;
+  }
+  
+  .ht-schedule-card {
+    padding: 15px;
+  }
+  
+  .ht-schedule-calendar-container {
+    padding: 12px;
+  }
+  
+  .ht-schedule-month-display {
+    font-size: 1.1rem;
+  }
+  
+  .ht-schedule-section-title {
+    font-size: 1.3rem;
+  }
+  
+  .ht-schedule-time-group-title {
+    font-size: 1.1rem;
+  }
+  
+  .ht-schedule-time-slot {
+    padding: 12px;
+  }
+  
+  .ht-schedule-back-btn {
+    padding: 10px 20px;
+    font-size: 0.95rem;
+  }
+  
+  .ht-schedule-continue-btn {
+    padding: 12px 40px;
+    font-size: 1rem;
+  }
 }

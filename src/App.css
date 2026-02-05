@@ -127,3 +127,38 @@ pre {
     padding: 15px;
   }
 }
+
+/* Add these styles at the END of your App.css file */
+
+/* Style for the homepage navbar wrapper */
+.homepage-navbar-wrapper {
+  background-color: white;
+  border-bottom: 1px solid #eee;
+  padding: 1rem 0;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+/* Ensure proper spacing for main content */
+.main-content {
+  min-height: calc(100vh - 200px);
+}
+
+/* Footer styling */
+.happy-tails-footer {
+  background-color: #f8f9fa;
+  padding: 2rem 0;
+  text-align: center;
+  margin-top: auto;
+}
+
+.happy-tails-footer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.happy-tails-footer p {
+  color: #666;
+  margin-bottom: 0.5rem;
+}

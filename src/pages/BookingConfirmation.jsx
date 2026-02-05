@@ -150,9 +150,7 @@ const BookingConfirmation = () => {
     
     if (!selectedServices || !pet || !priceData) return { formattedServices: services, totalPrice };
 
-    // Check if grooming is selected - IMPORTANT FIX HERE
-    // For Cats: Check if fullGrooming is selected
-    // For Dogs: Check if groomingType is selected
+    // Check if grooming is selected
     const hasGroomingSelected = 
       (pet.type === 'Cat' && selectedServices.fullGrooming === true) ||
       (pet.type === 'Dog' && selectedServices.groomingType);
@@ -403,8 +401,7 @@ const BookingConfirmation = () => {
                   <div className="ht-confirmation-details-column">
                     <div className="ht-confirmation-detail-section">
                       <h3 className="ht-confirmation-detail-title">
-                        <span className="ht-confirmation-detail-icon">🐕</span>
-                        Pet Information
+                        <span className="ht-confirmation-detail-badge">Pet Info</span>
                       </h3>
                       <div className="ht-confirmation-detail-content">
                         <div className="ht-confirmation-detail-item">
@@ -428,8 +425,7 @@ const BookingConfirmation = () => {
 
                     <div className="ht-confirmation-detail-section">
                       <h3 className="ht-confirmation-detail-title">
-                        <span className="ht-confirmation-detail-icon">📅</span>
-                        Appointment Schedule
+                        <span className="ht-confirmation-detail-badge">Appointment</span>
                       </h3>
                       <div className="ht-confirmation-detail-content">
                         <div className="ht-confirmation-detail-item">
@@ -449,8 +445,7 @@ const BookingConfirmation = () => {
 
                     <div className="ht-confirmation-detail-section">
                       <h3 className="ht-confirmation-detail-title">
-                        <span className="ht-confirmation-detail-icon">📞</span>
-                        Contact Information
+                        <span className="ht-confirmation-detail-badge">Contact Info</span>
                       </h3>
                       <div className="ht-confirmation-detail-content">
                         <div className="ht-confirmation-detail-item">
@@ -469,8 +464,7 @@ const BookingConfirmation = () => {
                   <div className="ht-confirmation-services-column">
                     <div className="ht-confirmation-services-section">
                       <h3 className="ht-confirmation-detail-title">
-                        <span className="ht-confirmation-detail-icon">✂️</span>
-                        Selected Services
+                        <span className="ht-confirmation-detail-badge">Services</span>
                       </h3>
                       <div className="ht-confirmation-services-list-compact">
                         {bookingData.services.map((service, index) => (
@@ -498,13 +492,8 @@ const BookingConfirmation = () => {
                     </div>
 
                     <div className="ht-confirmation-total-section">
-                      <div className="ht-confirmation-total-row">
-                        <span className="ht-confirmation-total-label">Subtotal:</span>
-                        <span className="ht-confirmation-total-value">₱ {bookingData.totalPrice}</span>
-                      </div>
-                      <div className="ht-confirmation-total-divider"></div>
                       <div className="ht-confirmation-total-row ht-confirmation-final-total">
-                        <span className="ht-confirmation-total-label">Estimated Total:</span>
+                        <span className="ht-confirmation-total-label">Total Price:</span>
                         <span className="ht-confirmation-total-price">₱ {bookingData.totalPrice}</span>
                       </div>
                       <div className="ht-confirmation-price-note">
@@ -514,58 +503,60 @@ const BookingConfirmation = () => {
                   </div>
                 </div>
 
-                <div className="ht-confirmation-divider-main"></div>
+            <div className="ht-confirmation-divider-main"></div>
 
-                <div className="ht-confirmation-reminders-section">
-                  <h3 className="ht-confirmation-reminders-title">
-                    <span className="ht-confirmation-reminders-icon">⚠️</span>
-                    IMPORTANT REMINDERS
-                  </h3>
-                  <div className="ht-confirmation-reminders-grid">
-                    <div className="ht-confirmation-reminder-item">
-                      <div className="ht-confirmation-reminder-icon">📞</div>
-                      <div className="ht-confirmation-reminder-content">
-                        <h4>Confirmation Call</h4>
-                        <p>You will receive a confirmation call or message within 2 hours.</p>
-                      </div>
-                    </div>
-                    <div className="ht-confirmation-reminder-item">
-                      <div className="ht-confirmation-reminder-icon">⏰</div>
-                      <div className="ht-confirmation-reminder-content">
-                        <h4>Arrival Time</h4>
-                        <p>Please arrive 10 minutes early for your appointment.</p>
-                      </div>
-                    </div>
-                    <div className="ht-confirmation-reminder-item">
-                      <div className="ht-confirmation-reminder-icon">⏳</div>
-                      <div className="ht-confirmation-reminder-content">
-                        <h4>Late Arrivals</h4>
-                        <p>Arrivals 15 minutes late may be cancelled and treated as a walk-in.</p>
-                      </div>
-                    </div>
-                    <div className="ht-confirmation-reminder-item">
-                      <div className="ht-confirmation-reminder-icon">💳</div>
-                      <div className="ht-confirmation-reminder-content">
-                        <h4>Payment</h4>
-                        <p>Payment is made after the grooming service.</p>
-                      </div>
-                    </div>
-                    <div className="ht-confirmation-reminder-item">
-                      <div className="ht-confirmation-reminder-icon">🔄</div>
-                      <div className="ht-confirmation-reminder-content">
-                        <h4>Rescheduling</h4>
-                        <p>Free rescheduling is allowed up to 4 hours before the appointment.</p>
-                      </div>
-                    </div>
-                    <div className="ht-confirmation-reminder-item">
-                      <div className="ht-confirmation-reminder-icon">💰</div>
-                      <div className="ht-confirmation-reminder-content">
-                        <h4>Price Estimate</h4>
-                        <p>Prices shown are estimates and may change after grooming assessment.</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+<div className="ht-confirmation-reminders-section">
+  <div className="ht-confirmation-reminders-header">
+    <h3 className="ht-confirmation-reminders-title">Important Reminders</h3>
+    <p className="ht-confirmation-reminders-description">
+      Please review these important details about your booking:
+    </p>
+  </div>
+  
+  <div className="ht-confirmation-reminders-list">
+    <div className="ht-confirmation-reminder-group">
+      <h4 className="ht-confirmation-reminder-group-title">Confirmation & Communication</h4>
+      <ul className="ht-confirmation-reminder-items">
+        <li className="ht-confirmation-reminder-item">
+          You will receive a confirmation call or message within 2 hours after booking.
+        </li>
+        <li className="ht-confirmation-reminder-item">
+          Please ensure your phone is accessible for the confirmation call.
+        </li>
+      </ul>
+    </div>
+
+    <div className="ht-confirmation-reminder-group">
+      <h4 className="ht-confirmation-reminder-group-title">Appointment Timing</h4>
+      <ul className="ht-confirmation-reminder-items">
+        <li className="ht-confirmation-reminder-item">
+          Please arrive 10 minutes early for your appointment.
+        </li>
+        <li className="ht-confirmation-reminder-item">
+          Arrivals 15 minutes late may be cancelled and treated as a walk-in appointment.
+        </li>
+        <li className="ht-confirmation-reminder-item">
+          Free rescheduling is allowed up to 4 hours before the appointment time.
+        </li>
+      </ul>
+    </div>
+
+    <div className="ht-confirmation-reminder-group">
+      <h4 className="ht-confirmation-reminder-group-title">Payment & Pricing</h4>
+      <ul className="ht-confirmation-reminder-items">
+        <li className="ht-confirmation-reminder-item">
+          Payment is made after the grooming service is completed.
+        </li>
+        <li className="ht-confirmation-reminder-item">
+          Prices shown are estimates and may change after grooming assessment.
+        </li>
+        <li className="ht-confirmation-reminder-item">
+          Additional charges may apply for special conditions or extra services.
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
 
                 <div className="ht-confirmation-button-container">
                   <div className="ht-confirmation-buttons">

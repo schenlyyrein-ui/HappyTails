@@ -90,51 +90,9 @@
   position: relative;
 }
 
-.ht-confirmation-step-circle::before {
-  font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
-  font-size: 20px;
-}
-
-.ht-confirmation-step:nth-child(1) .ht-confirmation-step-circle::before {
-  content: '📋';
-}
-
-.ht-confirmation-step:nth-child(2) .ht-confirmation-step-circle::before {
-  content: '✂️';
-}
-
-.ht-confirmation-step:nth-child(3) .ht-confirmation-step-circle::before {
-  content: '📅';
-}
-
-.ht-confirmation-step:nth-child(4) .ht-confirmation-step-circle::before {
-  content: '✅';
-}
-
+/* Show number always */
 .ht-confirmation-step-circle span {
-  display: none;
-}
-
-.ht-confirmation-step-active .ht-confirmation-step-circle span {
   display: block;
-  position: absolute;
-  bottom: -5px;
-  right: -5px;
-  background: #f53799;
-  color: white;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  font-size: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 2px solid white;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-}
-
-.ht-confirmation-step-active .ht-confirmation-step-circle::before {
-  content: '';
 }
 
 .ht-confirmation-step-active .ht-confirmation-step-circle {
@@ -234,15 +192,21 @@
 .ht-confirmation-detail-title {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #f53799;
+  color: #2c3e50;
   margin-bottom: 20px;
   display: flex;
   align-items: center;
   gap: 10px;
 }
 
-.ht-confirmation-detail-icon {
-  font-size: 1.8rem;
+.ht-confirmation-detail-badge {
+  background: linear-gradient(135deg, #f53799, #ff6bc0);
+  color: white;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  display: inline-block;
 }
 
 .ht-confirmation-detail-content {
@@ -352,42 +316,22 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 15px;
 }
 
 .ht-confirmation-total-label {
   font-weight: 600;
   color: #2c3e50;
-  font-size: 1.1rem;
-}
-
-.ht-confirmation-total-value {
-  font-weight: 700;
-  color: #f53799;
-  font-size: 1.2rem;
-}
-
-.ht-confirmation-total-divider {
-  height: 2px;
-  background: linear-gradient(to right, #f53799, #ff6bc0);
-  margin: 20px 0;
-  border-radius: 1px;
-}
-
-.ht-confirmation-final-total {
-  margin-top: 20px;
-  padding-top: 20px;
-  border-top: 3px solid #ff6bc0;
+  font-size: 1.3rem;
 }
 
 .ht-confirmation-total-price {
   font-weight: 800;
   color: #f53799;
-  font-size: 2rem;
+  font-size: 2.2rem;
 }
 
 .ht-confirmation-price-note {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   color: #7f8c8d;
   text-align: center;
   margin-top: 15px;
@@ -408,62 +352,90 @@
   margin-bottom: 40px;
 }
 
+.ht-confirmation-reminders-header {
+  margin-bottom: 30px;
+}
+
 .ht-confirmation-reminders-title {
   font-size: 1.8rem;
-  font-weight: 800;
-  color: #f53799;
-  margin-bottom: 30px;
-  text-align: center;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.ht-confirmation-reminders-description {
+  font-size: 1.1rem;
+  color: #7f8c8d;
+  line-height: 1.5;
+}
+
+.ht-confirmation-reminders-list {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 15px;
+  flex-direction: column;
+  gap: 25px;
 }
 
-.ht-confirmation-reminders-icon {
-  font-size: 2rem;
-}
-
-.ht-confirmation-reminders-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 20px;
-}
-
-.ht-confirmation-reminder-item {
+.ht-confirmation-reminder-group {
   background-color: #fff9fb;
   border-radius: 15px;
-  padding: 20px;
+  padding: 25px;
   border: 2px solid #ffe4f1;
-  display: flex;
-  align-items: flex-start;
-  gap: 15px;
   transition: all 0.3s ease;
 }
 
-.ht-confirmation-reminder-item:hover {
+.ht-confirmation-reminder-group:hover {
   border-color: #ff6bc0;
-  transform: translateY(-5px);
-  box-shadow: 0 10px 20px rgba(245, 55, 153, 0.2);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(245, 55, 153, 0.15);
 }
 
-.ht-confirmation-reminder-icon {
-  font-size: 1.8rem;
-  flex-shrink: 0;
+.ht-confirmation-reminder-group-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #f53799;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #ffe4f1;
+  display: flex;
+  align-items: center;
 }
 
-.ht-confirmation-reminder-content h4 {
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: #2c3e50;
-  margin-bottom: 8px;
+.ht-confirmation-reminder-group-title::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: #f53799;
+  border-radius: 50%;
+  margin-right: 12px;
 }
 
-.ht-confirmation-reminder-content p {
-  font-size: 0.95rem;
-  color: #7f8c8d;
-  line-height: 1.5;
+.ht-confirmation-reminder-items {
+  list-style-type: none;
+  padding: 0;
   margin: 0;
+}
+
+.ht-confirmation-reminder-item {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.ht-confirmation-reminder-item:last-child {
+  margin-bottom: 0;
+}
+
+.ht-confirmation-reminder-item::before {
+  content: '•';
+  color: #ff6bc0;
+  font-size: 1.2rem;
+  position: absolute;
+  left: 0;
+  top: 0;
 }
 
 .ht-confirmation-button-container {
@@ -567,10 +539,6 @@
   .ht-confirmation-reminders-title {
     font-size: 1.6rem;
   }
-  
-  .ht-confirmation-reminders-grid {
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  }
 }
 
 @media (max-width: 768px) {
@@ -613,12 +581,17 @@
   
   .ht-confirmation-detail-section,
   .ht-confirmation-services-section,
-  .ht-confirmation-total-section {
+  .ht-confirmation-total-section,
+  .ht-confirmation-reminders-content {
     padding: 20px;
   }
   
-  .ht-confirmation-reminder-item {
-    padding: 15px;
+  .ht-confirmation-reminders-text {
+    font-size: 0.95rem;
+  }
+  
+  .ht-confirmation-reminders-text strong {
+    min-width: 140px;
   }
   
   .ht-confirmation-buttons {
@@ -668,16 +641,14 @@
     max-width: 98%;
   }
   
-  .ht-confirmation-reminders-grid {
-    grid-template-columns: 1fr;
-  }
-  
-  .ht-confirmation-reminder-content h4 {
-    font-size: 1.1rem;
+  .ht-confirmation-reminders-text strong {
+    min-width: 100%;
+    display: block;
+    margin-bottom: 5px;
   }
   
   .ht-confirmation-total-price {
-    font-size: 1.6rem;
+    font-size: 1.8rem;
   }
   
   .ht-confirmation-back-btn {
@@ -702,7 +673,8 @@
   
   .ht-confirmation-detail-section,
   .ht-confirmation-services-section,
-  .ht-confirmation-total-section {
+  .ht-confirmation-total-section,
+  .ht-confirmation-reminders-content {
     padding: 15px;
   }
   
@@ -711,6 +683,14 @@
   }
   
   .ht-confirmation-service-name-compact {
+    font-size: 0.9rem;
+  }
+  
+  .ht-confirmation-reminders-title {
+    font-size: 1.4rem;
+  }
+  
+  .ht-confirmation-reminders-text {
     font-size: 0.9rem;
   }
   

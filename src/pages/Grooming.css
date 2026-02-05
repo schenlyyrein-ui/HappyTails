@@ -205,10 +205,10 @@
 
 /* Updated Grooming Packages Section */
 .grooming-services {
-  padding: 100px 40px;
+  padding: 100px 20px;
   background-color: #fff2fa;
   position: relative;
-  z-index: 4;
+  z-index: 3;
 }
 
 .container {
@@ -454,7 +454,7 @@
   margin: 0;
 }
 
-/* À La Carte Services Section */
+/* À La Carte Services Section - Redesigned */
 .ala-carte-services {
   padding: 100px 40px;
   background: white;
@@ -462,22 +462,223 @@
   z-index: 4;
 }
 
-.ala-carte-table-container {
-  background: #fff2fa;
-  border-radius: 25px;
-  padding: 40px;
-  box-shadow: 0 20px 50px rgba(245, 55, 153, 0.08);
-  border: 1px solid rgba(245, 55, 153, 0.1);
+.services-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.services-header h2 {
+  font-size: 42px;
+  font-weight: 900;
+  color: #333;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.services-header h2::after {
+  content: '';
+  display: block;
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(90deg, #f53799, #ff6b9d);
+  margin: 20px auto;
+  border-radius: 2px;
+}
+
+.services-subtitle {
+  font-size: 18px;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Modern Grid Layout */
+.ala-carte-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 30px;
   max-width: 1200px;
   margin: 0 auto;
 }
 
-.table-header {
+/* Service Card - Clean Design */
+.service-card {
+  background: rgb(251, 217, 231);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(245, 55, 153, 0.1);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
   display: flex;
-  justify-content: flex-end;
-  margin-bottom: 40px;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
 }
 
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(to bottom, #f53799, #ff6b9d);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(245, 55, 153, 0.15);
+  border-color: rgba(245, 55, 153, 0.2);
+}
+
+.service-card:hover::before {
+  opacity: 1;
+}
+
+.service-card-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #333;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f8f8f8;
+  position: relative;
+}
+
+.service-card-title::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, #f53799, #ff6b9d);
+}
+
+/* Price List - Clean Layout */
+.price-list {
+  flex: 1;
+}
+
+.price-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.price-item:last-child {
+  border-bottom: none;
+}
+
+.size-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.size-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+.size-weight {
+  font-size: 12px;
+  color: #888;
+  font-weight: 500;
+}
+
+.price-value {
+  font-size: 22px;
+  font-weight: 900;
+  color: #f53799;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.price-value::before {
+  content: '₱';
+  font-size: 16px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .ala-carte-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ala-carte-services {
+    padding: 80px 20px;
+  }
+  
+  .ala-carte-grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+  }
+  
+  .service-card {
+    padding: 25px;
+  }
+  
+  .service-card-title {
+    font-size: 20px;
+  }
+  
+  .price-value {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ala-carte-services {
+    padding: 60px 15px;
+  }
+  
+  .services-header h2 {
+    font-size: 32px;
+  }
+  
+  .services-subtitle {
+    font-size: 16px;
+  }
+  
+  .service-card {
+    padding: 20px;
+  }
+  
+  .price-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 15px 0;
+  }
+  
+  .price-value {
+    align-self: flex-end;
+    font-size: 24px;
+  }
+  
+  .book-now-btn {
+    width: 100%;
+    padding: 18px 30px;
+    font-size: 16px;
+  }
+}
+
+/* Book Now Button */
 .book-now-btn {
   background: linear-gradient(135deg, #f53799 0%, #ff6b9d 100%);
   color: white;
@@ -515,124 +716,194 @@
   box-shadow: 0 15px 35px rgba(245, 55, 153, 0.4);
 }
 
-.ala-carte-table {
-  display: flex;
-  flex-direction: column;
-  border-radius: 15px;
-  overflow: hidden;
-  border: 1px solid rgba(245, 55, 153, 0.15);
+/* Responsive Design Updates */
+@media (max-width: 768px) {
+  .price-tier {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+  
+  .price {
+    text-align: left; /* On mobile, align left for better readability */
+    margin-left: 0;
+    order: 2; /* Move price below weight range on mobile */
+  }
+  
+  .weight-range {
+    text-align: left;
+    order: 1; /* Weight range comes first on mobile */
+  }
 }
 
-.table-row {
-  display: flex;
-  transition: all 0.3s ease;
-}
-
-.header-row {
+/* Book Now Button */
+.book-now-btn {
   background: linear-gradient(135deg, #f53799 0%, #ff6b9d 100%);
   color: white;
+  border: none;
+  padding: 18px 45px;
+  font-size: 16px;
   font-weight: 800;
+  border-radius: 50px;
+  cursor: pointer;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
-  font-size: 16px;
-  text-align: center;
-}
-
-.service-row {
-  background: white;
-  border-bottom: 1px solid rgba(245, 55, 153, 0.1);
+  letter-spacing: 1px;
   transition: all 0.3s ease;
-}
-
-.service-row:hover {
-  background: rgba(245, 55, 153, 0.03);
-  transform: translateY(-2px);
-  box-shadow: 0 5px 15px rgba(245, 55, 153, 0.05);
-}
-
-.service-row:last-child {
-  border-bottom: none;
-}
-
-.service-col {
-  flex: 3;
-  padding: 25px 30px;
-  display: flex;
-  align-items: center;
-  font-weight: 600;
-  color: #333;
-  font-size: 17px;
-  border-right: 1px solid rgba(245, 55, 153, 0.1);
-}
-
-.weight-col {
-  flex: 1;
-  padding: 25px 15px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  border-right: 1px solid rgba(245, 55, 153, 0.1);
-}
-
-.weight-col:last-child {
-  border-right: none;
-}
-
-.weight-range {
-  font-size: 12px;
-  font-weight: 500;
-  opacity: 0.9;
-  margin-top: 5px;
-  letter-spacing: 0.3px;
-}
-
-.service-name {
+  box-shadow: 0 8px 25px rgba(245, 55, 153, 0.3);
   position: relative;
-  padding-left: 25px;
+  overflow: hidden;
 }
 
-.service-name::before {
+.book-now-btn::before {
+  content: '';
   position: absolute;
-  left: 0;
-  top: 50%;
-  transform: translateY(-50%);
-  font-size: 16px;
-  color: #f53799;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.7s;
 }
 
-.price {
-  font-size: 22px;
-  font-weight: 800;
-  color: #f53799;
-  background: linear-gradient(135deg, #fef6fb 0%, #fff0f9 100%);
-  border-radius: 10px;
-  padding: 15px 10px;
-  min-width: 120px;
-  transition: all 0.3s ease;
+.book-now-btn:hover::before {
+  left: 100%;
 }
 
-.service-row:hover .price {
-  background: linear-gradient(135deg, #fdeef8 0%, #ffe6f4 100%);
-  transform: scale(1.05);
-  box-shadow: 0 5px 15px rgba(245, 55, 153, 0.1);
+.book-now-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 15px 35px rgba(245, 55, 153, 0.4);
 }
 
+/* Remove the old table styles */
+.ala-carte-table-container,
+.ala-carte-table,
+.table-header,
+.table-row,
+.header-row,
+.service-row,
+.service-col,
+.weight-col,
 .table-footer {
-  margin-top: 40px;
-  text-align: center;
-  padding-top: 25px;
-  border-top: 1px dashed rgba(245, 55, 153, 0.2);
+  display: none;
 }
 
-.disclaimer {
-  font-size: 14px;
-  color: #888;
-  font-style: italic;
-  font-weight: 500;
+/* Responsive Design for Cards */
+@media (max-width: 1200px) {
+  .ala-carte-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
+@media (max-width: 992px) {
+  .ala-carte-services {
+    padding: 80px 30px;
+  }
+  
+  .ala-carte-card {
+    padding: 25px;
+  }
+  
+  .ala-carte-service-name {
+    font-size: 18px;
+  }
+  
+  .size-label {
+    min-width: 80px;
+  }
+  
+  .price {
+    font-size: 20px;
+    min-width: 70px;
+  }
+  
+  .weight-range {
+    min-width: 90px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ala-carte-cards-grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+  }
+  
+  .ala-carte-services {
+    padding: 60px 20px;
+  }
+  
+  .services-header .book-now-btn {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+  }
+  
+  .price-tier {
+    padding: 10px 0;
+  }
+  
+  .size-label {
+    font-size: 14px;
+    min-width: 70px;
+  }
+  
+  .price {
+    font-size: 18px;
+    min-width: 60px;
+  }
+  
+  .weight-range {
+    font-size: 10px;
+    min-width: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ala-carte-services {
+    padding: 50px 15px;
+  }
+  
+  .ala-carte-card {
+    padding: 20px;
+  }
+  
+  .ala-carte-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .service-icon {
+    margin-left: 0;
+    align-self: flex-end;
+  }
+  
+  .price-tier {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 15px 0;
+  }
+  
+  .size-label,
+  .price,
+  .weight-range {
+    width: 100%;
+    text-align: left;
+    min-width: auto;
+  }
+  
+  .price {
+    font-size: 20px;
+    font-weight: 900;
+    order: -1;
+  }
+  
+  .weight-range {
+    font-size: 12px;
+    color: #666;
+  }
+}
 /* Combined Dog Grooming-Deluxe & Gallery Section */
 .deluxe-gallery-section {
   padding: 100px 40px;

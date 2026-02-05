@@ -90,53 +90,6 @@
   position: relative;
 }
 
-.ht-booking-step-circle::before {
-  font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
-  font-size: 20px;
-}
-
-.ht-booking-step:nth-child(1) .ht-booking-step-circle::before {
-  content: '📋';
-}
-
-.ht-booking-step:nth-child(2) .ht-booking-step-circle::before {
-  content: '✂️';
-}
-
-.ht-booking-step:nth-child(3) .ht-booking-step-circle::before {
-  content: '📅';
-}
-
-.ht-booking-step:nth-child(4) .ht-booking-step-circle::before {
-  content: '✅';
-}
-
-.ht-booking-step-circle span {
-  display: none;
-}
-
-.ht-booking-step-active .ht-booking-step-circle span {
-  display: block;
-  position: absolute;
-  bottom: -5px;
-  right: -5px;
-  background: #f53799;
-  color: white;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  font-size: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 2px solid white;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-}
-
-.ht-booking-step-active .ht-booking-step-circle::before {
-  content: '';
-}
-
 .ht-booking-step-active .ht-booking-step-circle {
   background: linear-gradient(135deg, #f53799, #ff6bc0);
   color: white;
@@ -199,19 +152,6 @@
   height: 4px;
   background: linear-gradient(to right, #f53799, #ff6bc0);
   border-radius: 2px;
-}
-
-.ht-booking-selected-count {
-  text-align: center;
-  color: #f53799;
-  font-weight: 600;
-  margin-bottom: 15px;
-  font-size: 1.1rem;
-  background-color: #fff2fa;
-  padding: 8px 20px;
-  border-radius: 20px;
-  display: inline-block;
-  border: 2px solid #ffe4f1;
 }
 
 .ht-booking-pets-grid {
@@ -289,8 +229,16 @@
   margin-right: 25px;
   box-shadow: 0 8px 20px rgba(245, 55, 153, 0.3);
   color: white;
-  position: relative;
+  font-weight: bold;
   flex-shrink: 0;
+}
+
+.ht-booking-pet-dog {
+  background: linear-gradient(135deg, #ff6bc0, #f53799);
+}
+
+.ht-booking-pet-cat {
+  background: linear-gradient(135deg, #3498db, #2980b9);
 }
 
 .ht-booking-pet-info {
@@ -303,9 +251,6 @@
   font-weight: 800;
   color: #2c3e50;
   margin-bottom: 8px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
 }
 
 .ht-booking-pet-details {
@@ -313,9 +258,6 @@
   font-size: 1rem;
   margin: 0 0 6px 0;
   font-weight: 500;
-  display: flex;
-  align-items: center;
-  gap: 10px;
 }
 
 .ht-booking-pet-parent {
@@ -323,14 +265,6 @@
   font-size: 0.9rem;
   margin: 0;
   font-weight: 400;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.ht-booking-pet-parent::before {
-  content: '👤';
-  font-size: 0.8rem;
 }
 
 .ht-booking-pet-checkmark {

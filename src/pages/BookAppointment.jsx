@@ -139,14 +139,11 @@ const BookAppointment = () => {
     });
   };
 
-  
-
   const handleStepClick = (stepNumber) => {
     console.log('Step clicked:', stepNumber);
     
     switch(stepNumber) {
       case 1:
-        // Already on Information page
         setActiveStep(1);
         break;
       case 2:
@@ -176,8 +173,6 @@ const BookAppointment = () => {
   const handleBack = () => {
     setShowModal(false);
   };
-
-  const selectedCount = pets.filter(pet => pet.selected).length;
 
   return (
     <div className="ht-book-appointment">
@@ -233,8 +228,8 @@ const BookAppointment = () => {
                       className={`ht-booking-pet-item ${pet.selected ? 'ht-booking-pet-selected' : ''}`}
                       onClick={() => handleSelectPet(pet.id)}
                     >
-                      <div className="ht-booking-pet-avatar">
-                        {pet.type === 'Dog' ? '🐕' : '🐈'}
+                      <div className={`ht-booking-pet-avatar ht-booking-pet-${pet.type.toLowerCase()}`}>
+                        {pet.type.charAt(0)}
                       </div>
                       <div className="ht-booking-pet-info">
                         <h5 className="ht-booking-pet-name">{pet.name}</h5>
@@ -249,7 +244,7 @@ const BookAppointment = () => {
                           handleEditPet(pet);
                         }}
                       >
-                        ✏️ Edit
+                        Edit
                       </button>
                     </div>
                   ))}

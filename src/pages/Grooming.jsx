@@ -75,7 +75,7 @@ const Grooming = () => {
         <div className="hero-content">
           <div className="hero-container">
             <div className="hero-text-section">
-              <h1 className="hero-title">BOOKING & APPOINTMENT</h1>
+              <h1 className="hero-title">GROOMING</h1>
               
               <p className="hero-description">
                 Give your pets the ultimate grooming experience with our<br />
@@ -104,7 +104,7 @@ const Grooming = () => {
       <section className="grooming-services">
         <div className="container">
           <h2 className="services-title">OUR GROOMING PACKAGES</h2>
-          <p className="services-subtitle">Choose the perfect grooming service for your pet's needs.</p>
+          
           
           <div className="packages-grid">
             {/* Cat Grooming Package */}
@@ -127,7 +127,7 @@ const Grooming = () => {
                   <li>Nail trim with nail file</li>
                   <li>Teeth brushing</li>
                   <li>Cologne spray</li>
-                  <li>Free cat snack</li>
+                  <li>FREE cat stick tuna snack</li>
                 </ul>
                 <div 
                   className="learn-more-card"
@@ -161,9 +161,8 @@ const Grooming = () => {
                   <li>Ear cleaning with hair pull</li>
                   <li>Nail trim with nail file</li>
                   <li>Teeth brushing</li>
-                  <li>Denesting</li>
                   <li>Cologne spray</li>
-                  <li>Free puppycoincino</li>
+                  <li>FREE doggie biscuit</li>
                 </ul>
                 <div 
                   className="learn-more-card"
@@ -174,135 +173,267 @@ const Grooming = () => {
               </div>
             </div>
             
-            {/* Dog Grooming - Premium */}
-            <div className="package-card">
-              <div className="card-header">
-                <img 
-                  src="/src/assets/dog-premium.jpg" 
-                  alt="Dog Grooming Premium" 
-                  className="card-image"
-                />
-              </div>
-              <div className="package-content">
-                <h3 className="package-title">Dog Grooming - Premium</h3>
-                <div className="price-spacer"></div>
-                <p className="package-price">₱899</p>
-                <ul className="package-features">
-                  <li>Everything in Deluxe</li>
-                  <li>Professional styling</li>
-                  <li>Skin moisturizing treatment</li>
-                  <li>Paw & pad treatment</li>
-                  <li>Anomaly therapy bath</li>
-                  <li>Blueberry facial</li>
-                  <li>Premium cologne</li>
-                  <li>Free bandana & photo session</li>
-                </ul>
-                <div 
-                  className="learn-more-card"
-                  onClick={handleLearnMore}
-                >
-                  <p className="learn-more-text">LEARN MORE</p>
-                </div>
-              </div>
-            </div>
+          {/* Dog Grooming - Premium */}
+<div className="package-card">
+  <div className="card-header">
+    <img 
+      src="/src/assets/dog-premium.jpg" 
+      alt="Dog Grooming Premium" 
+      className="card-image"
+    />
+  </div>
+  <div className="package-content">
+    <h3 className="package-title">Dog Grooming - Premium</h3>
+    <div className="price-container">
+      <span className="starts-at-label">Starts at:</span>
+      <p className="package-price">₱359</p>
+    </div>
+    <ul className="package-features">
+      <li>Haircut</li>
+      <li>Bath & dry</li>
+      <li>Anal sac drain</li>
+      <li>Ear cleaning with hair pull</li>
+      <li>Nail trim with nail file</li>
+      <li>Teeth brushing</li>
+      <li>Cologne spray</li>
+       <li>Dematting</li>
+      <li>FREE puppuccino</li>
+    </ul>
+    <div 
+      className="learn-more-card"
+      onClick={handleLearnMore}
+    >
+      <p className="learn-more-text">LEARN MORE</p>
+    </div>
+  </div>
+</div>
           </div>
         </div>
       </section>
 
-      {/* À La Carte Services Section */}
-      <section className="ala-carte-services">
-        <div className="container">
-          <h2 className="services-title">À LA CARTE SERVICES</h2>
-          <p className="services-subtitle">Customize your pet's grooming experience with our individual services.</p>
-          
-          <div className="ala-carte-table-container">
-            <div className="table-header">
-              <button 
-                className="book-now-btn"
-                onClick={handleBookAppointment}
-              >
-                Book Now
-              </button>
+  {/* À La Carte Services Section - Clean Design */}
+<section className="ala-carte-services">
+  <div className="container">
+    <div className="services-header">
+      <h2>À LA CARTE SERVICES</h2>
+      <p className="services-subtitle">Customize your pet's grooming experience with our individual services.</p>
+    </div>
+    
+    <div className="ala-carte-grid">
+      {/* Bath & Blow dry */}
+      <div className="service-card">
+        <h3 className="service-card-title">Bath & Blow Dry</h3>
+        <div className="price-list">
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Small</span>
+              <span className="size-weight">Below 5kg</span>
             </div>
-            
-            <div className="ala-carte-table">
-              {/* Table Header Row */}
-              <div className="table-row header-row">
-                <div className="service-col">Service</div>
-                <div className="weight-col">SMALL<br/><span className="weight-range">(BELOW 5KG)</span></div>
-                <div className="weight-col">MEDIUM<br/><span className="weight-range">(6-10KG)</span></div>
-                <div className="weight-col">LARGE<br/><span className="weight-range">(11-30KG)</span></div>
-                <div className="weight-col">EXTRA LARGE<br/><span className="weight-range">(31KG AND UP)</span></div>
-              </div>
-              
-              {/* Service Rows */}
-              <div className="table-row service-row">
-                <div className="service-col">
-                  <span className="service-name">Bath & Blow dry</span>
-                </div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-              </div>
-              
-              <div className="table-row service-row">
-                <div className="service-col">
-                  <span className="service-name">Nail clip with nail file</span>
-                </div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-              </div>
-              
-              <div className="table-row service-row">
-                <div className="service-col">
-                  <span className="service-name">Face trim / Paw trim</span>
-                </div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-              </div>
-              
-              <div className="table-row service-row">
-                <div className="service-col">
-                  <span className="service-name">Dematting</span>
-                </div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-              </div>
-              
-              <div className="table-row service-row">
-                <div className="service-col">
-                  <span className="service-name">Doggy Spa</span>
-                </div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-              </div>
-              
-              <div className="table-row service-row">
-                <div className="service-col">
-                  <span className="service-name">Pet Hair Color</span>
-                </div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-                <div className="weight-col price">₱359</div>
-              </div>
+            <span className="price-value">200</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Medium</span>
+              <span className="size-weight">6-10kg</span>
             </div>
-            
-            <div className="table-footer">
-              {/* Table footer content if needed */}
+            <span className="price-value">250</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Large</span>
+              <span className="size-weight">11-30kg</span>
             </div>
+            <span className="price-value">300</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Extra Large</span>
+              <span className="size-weight">31kg & up</span>
+            </div>
+            <span className="price-value">350</span>
           </div>
         </div>
-      </section>
+      </div>
+
+      {/* Nail clip with nail file */}
+      <div className="service-card">
+        <h3 className="service-card-title">Nail Clip with Nail File</h3>
+        <div className="price-list">
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Small</span>
+              <span className="size-weight">Below 5kg</span>
+            </div>
+            <span className="price-value">80</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Medium</span>
+              <span className="size-weight">6-10kg</span>
+            </div>
+            <span className="price-value">100</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Large</span>
+              <span className="size-weight">11-30kg</span>
+            </div>
+            <span className="price-value">120</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Extra Large</span>
+              <span className="size-weight">31kg & up</span>
+            </div>
+            <span className="price-value">150</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Face trim / Paw trim */}
+      <div className="service-card">
+        <h3 className="service-card-title">Face Trim / Paw Trim</h3>
+        <div className="price-list">
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Small</span>
+              <span className="size-weight">Below 5kg</span>
+            </div>
+            <span className="price-value">150</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Medium</span>
+              <span className="size-weight">6-10kg</span>
+            </div>
+            <span className="price-value">150</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Large</span>
+              <span className="size-weight">11-30kg</span>
+            </div>
+            <span className="price-value">200</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Extra Large</span>
+              <span className="size-weight">31kg & up</span>
+            </div>
+            <span className="price-value">200</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Dematting */}
+      <div className="service-card">
+        <h3 className="service-card-title">Dematting</h3>
+        <div className="price-list">
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Small</span>
+              <span className="size-weight">Below 5kg</span>
+            </div>
+            <span className="price-value">250</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Medium</span>
+              <span className="size-weight">6-10kg</span>
+            </div>
+            <span className="price-value">250</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Large</span>
+              <span className="size-weight">11-30kg</span>
+            </div>
+            <span className="price-value">350</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Extra Large</span>
+              <span className="size-weight">31kg & up</span>
+            </div>
+            <span className="price-value">450</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Doggy Spa */}
+      <div className="service-card">
+        <h3 className="service-card-title">Doggy Spa</h3>
+        <div className="price-list">
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Small</span>
+              <span className="size-weight">Below 5kg</span>
+            </div>
+            <span className="price-value">250</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Medium</span>
+              <span className="size-weight">6-10kg</span>
+            </div>
+            <span className="price-value">250</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Large</span>
+              <span className="size-weight">11-30kg</span>
+            </div>
+            <span className="price-value">350</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Extra Large</span>
+              <span className="size-weight">31kg & up</span>
+            </div>
+            <span className="price-value">380</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Pet Hair Color */}
+      <div className="service-card">
+        <h3 className="service-card-title">Pet Hair Color</h3>
+        <div className="price-list">
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Small</span>
+              <span className="size-weight">Below 5kg</span>
+            </div>
+            <span className="price-value">100</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Medium</span>
+              <span className="size-weight">6-10kg</span>
+            </div>
+            <span className="price-value">120</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Large</span>
+              <span className="size-weight">11-30kg</span>
+            </div>
+            <span className="price-value">150</span>
+          </div>
+          <div className="price-item">
+            <div className="size-info">
+              <span className="size-name">Extra Large</span>
+              <span className="size-weight">31kg & up</span>
+            </div>
+            <span className="price-value">180</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+   
+  </div>
+</section>
 
       {/* Cat Grooming Section */}
       <section className="cat-grooming-section">

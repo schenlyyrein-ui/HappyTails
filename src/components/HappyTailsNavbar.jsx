@@ -45,11 +45,11 @@ const HappyTailsNavbar = () => {
             <div className="banner-content">
               <span className="banner-item">EVERY WEEKDAYS 🎁 5% OFF</span>
               <span className="banner-item">EVERY WEEKDAYS 🎁 5% OFF</span>
-              <span className="banner-item">EVERY WEEKDAYS 🎁 5.0% OFF</span>
               <span className="banner-item">EVERY WEEKDAYS 🎁 5% OFF</span>
               <span className="banner-item">EVERY WEEKDAYS 🎁 5% OFF</span>
               <span className="banner-item">EVERY WEEKDAYS 🎁 5% OFF</span>
-              <span className="banner-item">EVERY WEEKDAYS 🎁 5.0% OFF</span>
+              <span className="banner-item">EVERY WEEKDAYS 🎁 5% OFF</span>
+              <span className="banner-item">EVERY WEEKDAYS 🎁 5% OFF</span>
               <span className="banner-item">EVERY WEEKDAYS 🎁 5% OFF</span>
               <span className="banner-item">EVERY WEEKDAYS 🎁 5% OFF</span>
             </div>

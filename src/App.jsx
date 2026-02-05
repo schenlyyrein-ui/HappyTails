@@ -1,20 +1,34 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import HappyTailsNavbar from './components/HappyTailsNavbar';
 import Grooming from './pages/Grooming';
 import Home from './pages/Home';
 import BookAppointment from './pages/BookAppointment';
 import ChooseService from './pages/ChooseService';
 import ScheduleAppointment from './pages/ScheduleAppointment';
-import BookingConfirmation from './pages/BookingConfirmation'; // Add this import
+import BookingConfirmation from './pages/BookingConfirmation';
 import AppointmentConfirmed from './pages/AppointmentConfirmed';
 import './App.css';
+
+// Create a wrapper component that conditionally shows the navbar
+const NavbarWrapper = () => {
+  const location = useLocation();
+  const isHomePage = location.pathname === '/';
+  
+  // Don't show HappyTailsNavbar on Home page
+  if (isHomePage) {
+    return null;
+  }
+  
+  return <HappyTailsNavbar />;
+};
 
 function App() {
   return (
     <Router>
       <div className="App">
-        <HappyTailsNavbar />
+        {/* Conditionally render the navbar */}
+        <NavbarWrapper />
         
         <main className="main-content">
           <Routes>
@@ -23,8 +37,8 @@ function App() {
             <Route path="/booking" element={<BookAppointment />} />
             <Route path="/choose-service" element={<ChooseService />} />
             <Route path="/schedule" element={<ScheduleAppointment />} />
-            <Route path="/confirmation" element={<BookingConfirmation />} /> {/* Add this line */}
-          <Route path="/appointment-confirmed" element={<AppointmentConfirmed />} />
+            <Route path="/confirmation" element={<BookingConfirmation />} />
+            <Route path="/appointment-confirmed" element={<AppointmentConfirmed />} />
           </Routes>
         </main>
         
