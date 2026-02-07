@@ -1,0 +1,306 @@
+/* Checkout Page Styles - Specific overrides */
+.happy-tails-checkout-card {
+  border: 1px solid #f0f0f0 !important;
+  border-radius: 15px !important;
+  margin-bottom: 20px;
+  background-color: #fff !important; /* Keep white for shipping info card */
+}
+
+.happy-tails-checkout-card .card-body {
+  padding: 30px !important;
+  background-color: transparent !important;
+}
+
+.happy-tails-section-title {
+  color: #f53799 !important; /* Updated to bright pink */
+  margin-bottom: 20px !important;
+  padding-bottom: 10px !important;
+  border-bottom: 2px solid #ffe6f5 !important; /* Lighter pink border */
+  font-weight: 600 !important;
+  font-size: 1.3rem !important;
+}
+
+.happy-tails-form-group {
+  margin-bottom: 20px !important;
+}
+
+.happy-tails-form-group label {
+  color: #666 !important;
+  font-weight: 500 !important;
+  margin-bottom: 8px !important;
+  display: block !important;
+}
+
+.happy-tails-form-group .form-control,
+.happy-tails-form-group .form-select {
+  border: 2px solid #ffb3e0 !important; /* Softer pink border */
+  border-radius: 8px !important;
+  padding: 10px !important;
+  color: #333 !important;
+  width: 100% !important;
+  font-size: 1rem !important;
+  background-color: #fff !important; /* Keep white background for inputs */
+}
+
+.happy-tails-form-group .form-control:focus,
+.happy-tails-form-group .form-select:focus {
+  border-color: #f53799 !important; /* Updated to bright pink */
+  box-shadow: 0 0 0 0.25rem rgba(245, 55, 153, 0.25) !important; /* Updated to match new color */
+  outline: none !important;
+}
+
+/* Order Summary */
+.happy-tails-order-summary {
+  border: 1px solid #f0f0f0 !important;
+  border-radius: 15px !important;
+  background-color: #fff !important; /* Keep white for order summary card */
+  position: sticky !important;
+  top: 20px;
+}
+
+.happy-tails-order-summary .card-body {
+  padding: 25px !important;
+  background-color: transparent !important;
+}
+
+.happy-tails-order-items {
+  margin-bottom: 20px !important;
+}
+
+.happy-tails-order-item {
+  display: flex !important;
+  justify-content: space-between !important;
+  margin-bottom: 10px !important;
+  padding-bottom: 10px !important;
+  border-bottom: 1px solid #f5f5f5 !important; /* Light gray border */
+  color: #666 !important;
+  font-size: 0.95rem !important;
+}
+
+.happy-tails-order-totals {
+  border-top: 2px solid #f5f5f5 !important; /* Light gray border */
+  padding-top: 15px !important;
+  margin-top: 15px !important;
+}
+
+.happy-tails-order-line {
+  display: flex !important;
+  justify-content: space-between !important;
+  margin-bottom: 10px !important;
+  color: #666 !important;
+  font-size: 1rem !important;
+}
+
+.happy-tails-order-total {
+  color: #f53799 !important; /* Updated to bright pink */
+  font-weight: 600 !important;
+  font-size: 1.2rem !important;
+  margin-top: 10px !important;
+  padding-top: 10px !important;
+  border-top: 2px solid #ffb3e0 !important; /* Medium pink border */
+}
+
+.happy-tails-checkout-alert {
+  background-color: #fff2fa !important; /* Light pink background for alerts */
+  border: 1px solid #ffb3e0 !important; /* Medium pink */
+  color: #c2185b !important;
+  border-radius: 8px !important;
+  margin: 20px 0 !important;
+  padding: 15px !important;
+}
+
+.happy-tails-checkout-alert .alert-info {
+  background-color: transparent !important;
+  border-color: transparent !important;
+  color: inherit !important;
+}
+
+.happy-tails-place-order-btn {
+  width: 100% !important;
+  background-color: #f53799 !important; /* Updated to bright pink */
+  border: none !important;
+  color: white !important;
+  padding: 12px !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  margin-bottom: 15px !important;
+  transition: background-color 0.3s ease !important;
+  font-size: 1.1rem !important;
+}
+
+.happy-tails-place-order-btn:hover {
+  background-color: #d41d7a !important; /* Darker pink on hover */
+  color: white !important;
+}
+
+.happy-tails-back-to-cart {
+  width: 100% !important;
+  color: #f53799 !important; /* Updated to bright pink */
+  text-align: center !important;
+  text-decoration: none !important;
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  font-weight: 500 !important;
+}
+
+.happy-tails-back-to-cart:hover {
+  color: #d41d7a !important; /* Darker pink on hover */
+  text-decoration: underline !important;
+}
+
+/* Order Complete Page */
+.happy-tails-order-complete {
+  text-align: center !important;
+  padding: 60px 20px !important;
+  max-width: 600px !important;
+  margin: 0 auto !important;
+  background-color: #fff2fa !important; /* Keep light pink for success page */
+  border-radius: 15px !important;
+  box-shadow: 0 5px 25px rgba(245, 55, 153, 0.1) !important; /* Updated shadow color */
+}
+
+.happy-tails-success-icon {
+  margin-bottom: 30px !important;
+  animation: scaleIn 0.5s ease-out !important;
+}
+
+@keyframes scaleIn {
+  0% { transform: scale(0); opacity: 0; }
+  70% { transform: scale(1.1); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.happy-tails-order-title {
+  color: #f53799 !important; /* Updated to bright pink */
+  margin-bottom: 20px !important;
+  font-weight: 600 !important;
+  font-size: 2rem !important;
+}
+
+.happy-tails-order-message {
+  color: #666 !important;
+  font-size: 1.1rem !important;
+  margin-bottom: 20px !important;
+  line-height: 1.6 !important;
+  padding: 0 20px !important;
+}
+
+.happy-tails-order-number {
+  background-color: #fff2fa !important; /* Light pink background */
+  color: #d41d7a !important; /* Darker pink */
+  padding: 15px !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  margin: 30px 0 !important;
+  font-size: 1.2rem !important;
+  display: inline-block !important;
+}
+
+.happy-tails-back-to-shop {
+  background-color: #f53799 !important; /* Updated to bright pink */
+  border: none !important;
+  color: white !important;
+  padding: 12px 40px !important;
+  border-radius: 25px !important;
+  font-weight: 600 !important;
+  margin-top: 20px !important;
+  font-size: 1.1rem !important;
+  transition: all 0.3s ease !important;
+}
+
+.happy-tails-back-to-shop:hover {
+  background-color: #d41d7a !important; /* Darker pink on hover */
+  transform: translateY(-2px) !important;
+  box-shadow: 0 5px 15px rgba(245, 55, 153, 0.3) !important; /* Updated shadow color */
+}
+
+/* Form input styling overrides */
+.happy-tails-checkout-card input::placeholder,
+.happy-tails-checkout-card input::-webkit-input-placeholder {
+  color: #999 !important;
+  opacity: 1 !important;
+}
+
+.happy-tails-checkout-card input::-moz-placeholder {
+  color: #999 !important;
+  opacity: 1 !important;
+}
+
+.happy-tails-checkout-card input:-ms-input-placeholder {
+  color: #999 !important;
+  opacity: 1 !important;
+}
+
+.happy-tails-checkout-card input:-moz-placeholder {
+  color: #999 !important;
+  opacity: 1 !important;
+}
+
+/* Payment method specific styling */
+.happy-tails-checkout-card select.happy-tails-payment-select {
+  appearance: none !important;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23f53799' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important; /* Updated to bright pink */
+  background-repeat: no-repeat !important;
+  background-position: right 0.75rem center !important;
+  background-size: 16px 12px !important;
+  padding-right: 2.5rem !important;
+}
+
+/* Responsive adjustments for checkout */
+@media (max-width: 768px) {
+  .happy-tails-checkout-card .card-body,
+  .happy-tails-order-summary .card-body {
+    padding: 20px !important;
+  }
+  
+  .happy-tails-order-summary {
+    position: static !important;
+    margin-top: 20px !important;
+  }
+  
+  .happy-tails-section-title {
+    font-size: 1.2rem !important;
+  }
+  
+  .happy-tails-order-complete {
+    padding: 40px 15px !important;
+    margin: 20px !important;
+  }
+  
+  .happy-tails-order-title {
+    font-size: 1.8rem !important;
+  }
+  
+  .happy-tails-order-message {
+    font-size: 1rem !important;
+    padding: 0 !important;
+  }
+}
+
+/* Ensure all buttons in checkout have pink theme */
+.happy-tails-checkout-card .btn,
+.happy-tails-order-summary .btn {
+  border-radius: 8px !important;
+  font-weight: 500 !important;
+  transition: all 0.3s ease !important;
+}
+
+/* Card number input styling */
+.happy-tails-form-group input[type="text"]:focus {
+  background-color: #fff !important;
+}
+
+/* Make form labels more visible */
+.happy-tails-form-group .form-label {
+  font-size: 0.95rem !important;
+  margin-bottom: 0.5rem !important;
+}
+
+/* Shipping and payment sections spacing */
+.happy-tails-checkout-card h4:not(:first-child) {
+  margin-top: 30px !important;
+  padding-top: 20px !important;
+  border-top: 1px solid #f5f5f5 !important; /* Light gray border for white cards */
+}
